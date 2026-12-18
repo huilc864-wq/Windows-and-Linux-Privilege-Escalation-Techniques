@@ -1,4 +1,4 @@
-# Windows & Linux Privilege Escalation: Complete Guide
+# Windows Privilege Escalation: Complete Guide
 
 > **Disclaimer:** Use every technique in this guide only in authorized environments: your own lab, CTFs (HackTheBox, TryHackMe, VulnHub), or a penetration test with written permission. Using these techniques on any system without permission is illegal.
 
