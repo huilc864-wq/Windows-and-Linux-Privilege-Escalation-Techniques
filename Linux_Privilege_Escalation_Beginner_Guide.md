@@ -1,20 +1,18 @@
 # 🐧 Linux Privilege Escalation
 
-##Table of Contents
-**Linux Privilege Escalation**
+## Table of Contents
 
-Essential Basics
-Kernel Exploits
-Service Exploits
-Weak File Permissions
-Backup SSH Keys
-Sudo Misconfiguration
-Abusing Intended Functionality
-PATH / LD_PRELOAD / LD_LIBRARY_PATH
-CronJobs File Permissions
-Wildcards & Filenames
-SUID & SGID Shell Escape Sequences
-
+- [Essential Basics](#essential-basics)
+- [Kernel Exploits](#kernel-exploits)
+- [Service Exploits](#service-exploits)
+- [Weak File Permissions](#weak-file-permissions)
+- [Backup SSH Keys](#backup-ssh-keys)
+- [Sudo Misconfiguration](#sudo-misconfiguration)
+- [Abusing Intended Functionality](#abusing-intended-functionality)
+- [PATH / LD_PRELOAD / LD_LIBRARY_PATH](#path--ld_preload--ld_library_path)
+- [CronJobs File Permissions](#cronjobs-file-permissions)
+- [Wildcards & Filenames](#wildcards--filenames)
+- [SUID & SGID Shell Escape Sequences](#suid--sgid-shell-escape-sequences)
 ## Episode-01: Essential Basics
 
 ### Linux Privilege Escalation Strategy
